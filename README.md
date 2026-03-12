@@ -1,4 +1,4 @@
-# ProductVault — Product Manager App
+# Product Manager App
 
 A single-page application built with React for managing a product inventory.
 
@@ -31,8 +31,6 @@ product-manager/
 │   │   └── ProductContext.js # global state, actions, and API calls
 │   ├── services/
 │   │   └── productService.js # axios API calls (GET, POST, PUT, DELETE)
-│   ├── tests/
-│   │   └── App.integration.test.js
 │   ├── App.js
 │   ├── App.css
 │   └── index.js
@@ -74,12 +72,6 @@ npm run api
 ```bash
 npm start
 # App runs at http://localhost:3000
-```
-
-### Running Tests
-
-```bash
-npm test
 ```
 
 ---
