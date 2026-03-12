@@ -1,0 +1,54 @@
+{
+  "products": [
+    {
+      "name": "Running Shoes",
+      "price": 90.02,
+      "category": "Footwear",
+      "description": "Lightweight and breathable shoes for everyday running.",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Stainless Steel Water Bottle",
+      "price": 24.99,
+      "category": "Lifestyle",
+      "description": "500ml insulated bottle, keeps drinks cold for 12 hours."
+    },
+    {
+      "id": "3",
+      "name": "Wireless Earbuds",
+      "price": 59.99,
+      "category": "Electronics",
+      "description": "Compact earbuds with active noise cancellation and 6hr battery."
+    },
+    {
+      "id": "4",
+      "name": "Backpack 20L",
+      "price": 49,
+      "category": "Bags",
+      "description": "Durable everyday backpack with laptop sleeve and side pockets."
+    },
+    {
+      "id": "5",
+      "name": "Desk Organizer",
+      "price": 19.99,
+      "category": "Home Office",
+      "description": "Compact organizer with compartments for stationery and cables."
+    },
+    {
+      "name": "Sunglass",
+      "price": 34.5,
+      "category": "Accessories",
+      "description": "UV400 polarized lenses with lightweight frame.",
+      "id": "6"
+    },
+    {
+      "id": "e5d8",
+      "name": "Iphone",
+      "price": 123,
+      "category": "Accessories",
+      "description": ""
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
